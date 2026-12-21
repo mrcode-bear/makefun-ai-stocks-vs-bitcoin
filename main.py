@@ -9,6 +9,9 @@ gold rush the dependable fortune is made selling the picks, shovels
 and electricity. AI companies bank that revenue quarter after
 quarter; Bitcoin earns nothing and must simply hope the market keeps
 treating it as the gold. Cash flow beats hope over twelve months.
+Revision pass: kept the entry line unchanged, rechecked it names the
+winner first, gives the gold-rush reason in one image, and closes on
+the contrast without adding a second claim or a hedge.
 """
 
 import os
